@@ -1,6 +1,6 @@
 Welcome to the gigdev-zoo wiki!
 
-## 電子工作
+## 電子工作系
 ### ムーバブルくびふりちゃん (~2020/10)
 <img src="https://github.com/snowmoon1242/gigdev-zoo/blob/master/images/kubifuri_chan/2021-11-04_15.01.10.png?raw=true" width="480">
 
@@ -53,7 +53,7 @@ Welcome to the gigdev-zoo wiki!
     - 2020/06/06 サーボモータ２つで動くカメラ台座をゲットして、キーボード入力で首振りできるようにした
 
 ### ムーバブルロボットくん
-<img src="https://github.com/snowmoon1242/gigdev-zoo/blob/master/images/movable_robotkun/2021-11-04_14.50.47.png?raw=true" width="480">
+<img src="https://github.com/snowmoon1242/gigdev-zoo/blob/master/images/movable_robotkun/2021-11-04_14.50.47.png?raw=true" width="240">
 
 - できること
     - キャタピラをBlueToothのゲームパッドで動かせる、なんちゃってラズパイラジコン。
@@ -85,8 +85,11 @@ Welcome to the gigdev-zoo wiki!
 
 ### おしえてQAボット (~2020/04)
 チャンネル1
+
 <img src="https://github.com/snowmoon1242/gigdev-zoo/blob/master/images/oshiete_qabot/2020-12-11_12.56.18.png?raw=true" width="480">
+
 チャンネル2
+
 <img src="https://github.com/snowmoon1242/gigdev-zoo/blob/master/images/oshiete_qabot/2020-12-11_12.57.44.png?raw=true" width="480">
 
 - できること
